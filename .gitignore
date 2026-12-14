@@ -1,0 +1,4 @@
+*.zip
+sample_out/
+sample.txt
+*.bak
